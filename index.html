@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Groundwork Capital Group</title>
+  <meta name="description" content="Groundwork Capital Group is an Atlanta-based holding company that builds, operates, and grows focused software businesses.">
+  <meta property="og:title" content="Groundwork Capital Group">
+  <meta property="og:description" content="We lay the groundwork for focused, durable software businesses.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://groundworkcapitalgrp.com/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3a2e'/%3E%3Crect x='14' y='38' width='36' height='6' rx='2' fill='%23c8a165'/%3E%3Crect x='18' y='28' width='28' height='6' rx='2' fill='%23e9dcc4'/%3E%3Crect x='22' y='18' width='20' height='6' rx='2' fill='%23e9dcc4' opacity='.6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --forest: #1f3a2e;
+      --forest-deep: #142820;
+      --sand: #f6f1e7;
+      --clay: #e9dcc4;
+      --brass: #c8a165;
+      --ink: #1d2420;
+      --muted: #5b655f;
+      --line: rgba(31, 58, 46, .14);
+      --serif: "Fraunces", Georgia, serif;
+      --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--sans); color: var(--ink); background: var(--sand); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    .wrap { width: min(1120px, 100% - 3rem); margin-inline: auto; }
+
+    /* Nav */
+    nav { position: absolute; inset: 0 0 auto 0; z-index: 10; padding: 1.75rem 0; }
+    nav .wrap { display: flex; align-items: center; justify-content: space-between; }
+    .brand { display: flex; align-items: center; gap: .75rem; text-decoration: none; color: var(--sand); font-weight: 600; letter-spacing: .02em; }
+    .mark { width: 34px; height: 34px; }
+    nav ul { list-style: none; display: flex; gap: 2rem; }
+    nav ul a { color: rgba(246, 241, 231, .8); text-decoration: none; font-size: .95rem; transition: color .2s; }
+    nav ul a:hover { color: var(--brass); }
+
+    /* Hero */
+    .hero { position: relative; min-height: 92vh; display: flex; align-items: center; color: var(--sand); background: radial-gradient(1200px 600px at 85% 15%, rgba(200, 161, 101, .18), transparent 60%), linear-gradient(160deg, var(--forest) 0%, var(--forest-deep) 100%); overflow: hidden; }
+    .hero .wrap { position: relative; z-index: 2; padding: 8rem 0 10rem; }
+    .eyebrow { font-size: .8rem; letter-spacing: .22em; text-transform: uppercase; color: var(--brass); font-weight: 600; margin-bottom: 1.5rem; }
+    .hero h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(2.6rem, 6.5vw, 5.2rem); line-height: 1.05; letter-spacing: -.02em; max-width: 14ch; }
+    .hero h1 em { font-style: italic; color: var(--brass); }
+    .hero p { margin-top: 1.75rem; max-width: 46ch; font-size: 1.15rem; color: rgba(246, 241, 231, .78); }
+    .btn { display: inline-block; margin-top: 2.5rem; padding: .95rem 1.8rem; border-radius: 999px; background: var(--brass); color: var(--forest-deep); text-decoration: none; font-weight: 600; transition: transform .2s, background .2s; }
+    .btn:hover { transform: translateY(-2px); background: #d6b37c; }
+    .strata { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; width: 100%; height: auto; display: block; }
+
+    /* Sections */
+    section { padding: 7rem 0; }
+    .section-head { max-width: 640px; margin-bottom: 4rem; }
+    .section-head .eyebrow { color: #9a7741; }
+    h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; letter-spacing: -.01em; color: var(--forest); }
+    .section-head p { margin-top: 1.25rem; color: var(--muted); font-size: 1.08rem; }
+
+    .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .pillar { background: #fffdf8; border: 1px solid var(--line); border-radius: 20px; padding: 2.25rem; transition: transform .25s, box-shadow .25s; }
+    .pillar:hover { transform: translateY(-4px); box-shadow: 0 18px 40px -24px rgba(20, 40, 32, .35); }
+    .pillar .num { font-family: var(--serif); font-size: 1rem; color: #9a7741; }
+    .pillar h3 { font-family: var(--serif); font-weight: 600; font-size: 1.5rem; color: var(--forest); margin: .75rem 0 .75rem; }
+    .pillar p { color: var(--muted); }
+
+    .focus { background: var(--clay); }
+    .focus-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 4rem; align-items: start; }
+    .focus ul { list-style: none; border-top: 1px solid var(--line); }
+    .focus li { display: flex; gap: 1.25rem; padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
+    .focus li span { flex: 0 0 auto; width: 10px; height: 10px; margin-top: .55rem; border-radius: 3px; background: var(--forest); }
+    .focus li strong { display: block; font-weight: 600; color: var(--forest); margin-bottom: .2rem; }
+    .focus li p { color: var(--muted); }
+
+    .contact { background: var(--forest); color: var(--sand); text-align: center; }
+    .contact h2 { color: var(--sand); max-width: 18ch; margin-inline: auto; }
+    .contact p { color: rgba(246, 241, 231, .75); margin-top: 1.25rem; font-size: 1.08rem; }
+    .contact .btn { margin-top: 2.25rem; }
+
+    footer { background: var(--forest-deep); color: rgba(246, 241, 231, .55); font-size: .88rem; padding: 2rem 0; }
+    footer .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+
+    @media (max-width: 860px) {
+      nav ul { display: none; }
+      .pillars, .focus-grid { grid-template-columns: 1fr; }
+      .focus-grid { gap: 2.5rem; }
+      section { padding: 5rem 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .pillar, .btn { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Groundwork Capital Group home">
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect x="6" y="40" width="52" height="8" rx="2.5" fill="#c8a165"/>
+          <rect x="13" y="28" width="38" height="8" rx="2.5" fill="#e9dcc4"/>
+          <rect x="20" y="16" width="24" height="8" rx="2.5" fill="#e9dcc4" opacity=".55"/>
+        </svg>
+        Groundwork Capital Group
+      </a>
+      <ul>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#focus">Focus</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="wrap">
+      <div class="eyebrow">Atlanta, Georgia</div>
+      <h1>We lay the <em>groundwork</em> for durable businesses.</h1>
+      <p>Groundwork Capital Group is a holding company that builds, operates, and grows focused software businesses, pairing hands-on operating experience with practical, modern technology.</p>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+    <svg class="strata" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 120 C 240 80, 480 150, 720 110 S 1200 70, 1440 105 L1440 220 L0 220 Z" fill="#c8a165" opacity=".22"/>
+      <path d="M0 155 C 300 120, 560 185, 860 150 S 1260 125, 1440 145 L1440 220 L0 220 Z" fill="#e9dcc4" opacity=".35"/>
+      <path d="M0 190 C 320 170, 640 210, 960 185 S 1300 175, 1440 185 L1440 220 L0 220 Z" fill="#f6f1e7"/>
+    </svg>
+  </header>
+
+  <main>
+    <section id="approach">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Our approach</div>
+          <h2>Strong foundations, built one layer at a time.</h2>
+          <p>We keep each business focused, well run, and ready for whatever comes next.</p>
+        </div>
+        <div class="pillars">
+          <article class="pillar">
+            <div class="num">01</div>
+            <h3>Build</h3>
+            <p>We start with a real problem and ship a focused product that solves it well, with security and reliability designed in from day one.</p>
+          </article>
+          <article class="pillar">
+            <div class="num">02</div>
+            <h3>Operate</h3>
+            <p>Disciplined execution, clear ownership, and careful use of capital. We run lean and measure what matters.</p>
+          </article>
+          <article class="pillar">
+            <div class="num">03</div>
+            <h3>Grow</h3>
+            <p>We invest in the people, partnerships, and systems that help a good product become a lasting business.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="focus" id="focus">
+      <div class="wrap focus-grid">
+        <div class="section-head">
+          <div class="eyebrow">Where we focus</div>
+          <h2>Practical software for everyday needs.</h2>
+          <p>We're drawn to markets where thoughtful design and modern AI can make complicated tasks simple.</p>
+        </div>
+        <ul>
+          <li><span></span><div><strong>Consumer financial tools</strong><p>Products that help people stay organized and confident about their finances.</p></div></li>
+          <li><span></span><div><strong>AI-assisted workflows</strong><p>Applied AI that removes tedious, error-prone steps.</p></div></li>
+          <li><span></span><div><strong>Trust and privacy by default</strong><p>Products that treat customer data with the care it deserves.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <h2>Let's build something solid together.</h2>
+        <p>For partnerships, inquiries, or introductions, we'd love to hear from you.</p>
+        <a class="btn" href="mailto:hello@groundworkcapitalgrp.com">hello@groundworkcapitalgrp.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; 2026 Groundwork Capital Group, Inc.</span>
+      <span>Atlanta, Georgia</span>
+    </div>
+  </footer>
+</body>
+</html>
